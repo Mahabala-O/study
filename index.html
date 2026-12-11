@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Study</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Index of learning projects: a quiet list, one row per project, same type and palette as the projects themselves. */
+:root{
+  --paper:#f3f5f8; --surface:#ffffff; --ink:#152033; --muted:#566275; --line:#d7dde6; --accent:#1f4fd1; --accent-bg:#e7edfc;
+  --f-display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){:root{
+  --paper:#0e131b; --surface:#151c27; --ink:#e5e9f0; --muted:#9aa6b8; --line:#2a3445; --accent:#86a7ff; --accent-bg:#1b2849; color-scheme:dark }}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6}
+main{max-width:760px;margin:0 auto;padding-block:clamp(40px,9vw,96px) 80px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:40px}
+header{display:flex;flex-direction:column;gap:8px}
+h1{font-family:var(--f-display);font-weight:800;font-stretch:85%;font-size:clamp(2.4rem,7vw,3.4rem);line-height:1;margin:0;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0;max-width:52ch}
+.label{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 10px}
+ul{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+li a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:18px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+li a:hover h2,li a:focus-visible h2{color:var(--accent)}
+li a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h2{font-family:var(--f-display);font-weight:700;font-stretch:92%;font-size:1.3rem;margin:0;transition:color .15s}
+.desc{grid-column:1;margin:0;color:var(--muted);max-width:56ch}
+.tags{grid-column:1;display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.tags span{font-family:var(--f-mono);font-size:.74rem;padding:1px 7px;border-radius:3px;background:var(--accent-bg);color:var(--accent)}
+.go{grid-column:2;grid-row:1;font-family:var(--f-mono);font-size:.8rem;color:var(--muted);align-self:center;white-space:nowrap}
+footer{color:var(--muted);font-size:.84rem}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Study</h1>
+    <p class="sub">Tools I've built for courses and things I'm learning.</p>
+  </header>
+
+  <section>
+    <p class="label">Projects</p>
+    <ul>
+      <li><a href="203b-prep/">
+        <h2>203B Prep</h2>
+        <span class="go">Open →</span>
+        <p class="desc">Managerial accounting and Excel for 203B's weekly profitability cases: statements, cost behavior and break-even, Excel for Python and SQL users, and three practice cases with workbooks.</p>
+        <div class="tags"><span>accounting</span><span>excel</span><span>course prep</span></div>
+      </a></li>
+    </ul>
+  </section>
+
+  <footer>Progress inside each project is saved per browser.</footer>
+</main>
+</body>
+</html>

@@ -1,4 +1,10 @@
-<title>203B Prep</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Accounting &amp; Excel Prep · 203B</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,8 +45,6 @@ button{font:inherit;color:inherit}
 /* shell */
 .shell{display:grid;grid-template-columns:268px minmax(0,1fr);min-height:100vh}
 .side{position:sticky;top:env(safe-area-inset-top,0px);height:100vh;overflow:auto;background:var(--surface);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:20px;padding-block:22px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:18px}
-.back{font-size:.84rem;color:var(--muted);text-decoration:none;margin-bottom:-10px}
-.back:hover{color:var(--input)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .brand-cell{font-family:var(--f-mono);font-size:.72rem;border:1.5px solid var(--input);color:var(--input);background:var(--input-bg);padding:2px 6px;border-radius:3px;font-weight:600}
 .brand b{font-family:var(--f-display);font-size:1.25rem;font-weight:800;font-stretch:85%}
@@ -223,9 +227,27 @@ body.mac .k-mac,body.win .k-win{display:inline}
 input.search{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:var(--r);padding:8px 12px;font:inherit;width:100%;max-width:360px}
 </style>
 
+</head>
+<body>
+<!-- study-bar:start -->
+<style>
+#study-bar{all:initial;display:flex;flex-wrap:wrap;gap:2px 6px;align-items:baseline;box-sizing:border-box;width:100%;position:relative;z-index:60;
+ font:500 13px/1.4 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:#566275;background:#f3f5f8;border-bottom:1px solid #d7dde6;
+ padding:7px max(16px,env(safe-area-inset-right,0px)) 7px max(16px,env(safe-area-inset-left,0px))}
+#study-bar a{all:unset;cursor:pointer;color:#152033;font-weight:600}
+#study-bar a:hover{color:#1f4fd1;text-decoration:underline}
+#study-bar a:focus-visible{outline:2px solid #1f4fd1;outline-offset:2px;border-radius:2px}
+#study-bar b{all:unset;color:#152033}
+#study-bar i{all:unset;color:#9aa6b8}
+@media (prefers-color-scheme:dark){#study-bar{color:#9aa6b8;background:#0e131b;border-bottom-color:#2a3445}#study-bar a,#study-bar b{color:#e5e9f0}#study-bar a:hover{color:#86a7ff}#study-bar i{color:#566275}}
+</style>
+<nav id="study-bar" aria-label="Site"><a href="/">Study</a> <i>/</i> <span>203B</span> <i>/</i> <b>Accounting &amp; Excel Prep</b></nav>
+<!-- study-bar:end -->
+
+
+
 <div class="shell">
   <aside class="side">
-    <a class="back" id="back-link" href="../" hidden>&larr; All projects</a>
     <a class="brand" href="#home"><span class="brand-cell">B203</span><b>203B Prep</b></a>
     <nav class="nav" aria-label="Modules">
       <a href="#home"><span class="col">A</span>Start here<span class="pct"></span></a>
@@ -706,7 +728,7 @@ FROM sales GROUP BY region, product;</pre>
 </div>
 
 <script>
-const XLSX_FILES = /*XLSX_DATA*/;
+const XLSX_FILES = {};
 </script>
 <script>
 (function(){
@@ -1603,8 +1625,6 @@ if(inClaude){
   (async () => { try{ dl = await window.claude.use("downloads"); }catch(e){ dl = null; }
     if(!dl) $("#dl-status").textContent = "Downloads aren't available in this view.";
   })();
-} else {
-  const back = $("#back-link"); if(back) back.hidden = false;
 }
 
 /* ================= GLOSSARY ================= */
@@ -1680,3 +1700,6 @@ const st = document.createElement("style"); st.textContent = "body.mac td.k-mac,
 renderIS(); renderBS(); initSort(); renderDrop(); renderRC(); renderABC(); renderRef(); runLab(); renderGloss(); renderProgress(); route();
 })();
 </script>
+
+</body>
+</html>

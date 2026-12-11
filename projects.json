@@ -1,0 +1,104 @@
+{
+  "site": "Study",
+  "tagline": "Tools I've built for my courses and for things I'm learning on my own.",
+  "sections": [
+    {
+      "code": "BANA 201A",
+      "topic": "Business statistics",
+      "items": [
+        {
+          "name": "Formula & Problem Guide",
+          "path": "201a/formula-guide",
+          "desc": "Figure out which test or formula a problem needs, then work it: chapter 2–10 formulas with Excel steps, and the final exam reference."
+        }
+      ]
+    },
+    {
+      "code": "203B",
+      "topic": "Managerial accounting",
+      "items": [
+        {
+          "name": "Accounting & Excel Prep",
+          "path": "203b/prep",
+          "desc": "Statements, cost behavior and break-even, Excel for Python and SQL users, and three practice cases with workbooks."
+        }
+      ]
+    },
+    {
+      "code": "BANA 205",
+      "topic": "Marketing strategy",
+      "items": [
+        {
+          "name": "Blue Simulation Playbook",
+          "path": "205/blue-playbook",
+          "desc": "Both runs of the Blue detergent simulation, year by year: the decisions, the results, and what changed between them."
+        }
+      ]
+    },
+    {
+      "code": "BANA 212",
+      "topic": "Python for business analytics",
+      "items": [
+        {
+          "name": "Quiz Practice",
+          "path": "212/quiz-practice",
+          "desc": "Pandas practice: lambda and apply, map, groupby and aggregation, reshaping, and reading error messages."
+        }
+      ]
+    },
+    {
+      "code": "BANA 273",
+      "topic": "Machine learning",
+      "items": [
+        {
+          "name": "Model Evaluation Practice",
+          "path": "273/model-practice",
+          "desc": "Validation, metrics, ROC and profit curves, trees, naive Bayes, logistic regression and ensembles, with hand calculations and exam prep."
+        },
+        {
+          "name": "Hotel Project Quiz",
+          "path": "273/hotel-project-quiz",
+          "desc": "A practice quiz on the hotel booking cancellations project."
+        }
+      ]
+    },
+    {
+      "code": "BANA 279",
+      "topic": "Business data management",
+      "items": [
+        {
+          "name": "Midterm Practice",
+          "path": "279/midterm-practice",
+          "desc": "Entities, keys, ERDs, normalization and data warehouses from weeks 1–6, with practice that adapts as you go."
+        },
+        {
+          "name": "ERD & Normalization Practice",
+          "path": "279/erd-practice",
+          "desc": "Turn business rules into ERDs, ERDs into tables, and tables into third normal form."
+        }
+      ]
+    },
+    {
+      "code": "Self-study",
+      "topic": "",
+      "items": [
+        {
+          "name": "SQL Lab",
+          "url": "https://portfolio-mo.vercel.app/sql-lab",
+          "desc": "A SQL diagnostic and practice problems checked against hidden tests. Hosted on my portfolio."
+        }
+      ]
+    },
+    {
+      "code": "Career",
+      "topic": "",
+      "items": [
+        {
+          "name": "Career Fair Employer Guide",
+          "path": "career/fair-guide",
+          "desc": "All 60 employers at the fall fair, ranked by how likely they are to hire analysts, with what to bring up at each table."
+        }
+      ]
+    }
+  ]
+}

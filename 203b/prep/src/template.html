@@ -1,10 +1,4 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>203B Prep</title>
+<title>Accounting & Excel Prep</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,8 +39,6 @@ button{font:inherit;color:inherit}
 /* shell */
 .shell{display:grid;grid-template-columns:268px minmax(0,1fr);min-height:100vh}
 .side{position:sticky;top:env(safe-area-inset-top,0px);height:100vh;overflow:auto;background:var(--surface);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:20px;padding-block:22px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:18px}
-.back{font-size:.84rem;color:var(--muted);text-decoration:none;margin-bottom:-10px}
-.back:hover{color:var(--input)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .brand-cell{font-family:var(--f-mono);font-size:.72rem;border:1.5px solid var(--input);color:var(--input);background:var(--input-bg);padding:2px 6px;border-radius:3px;font-weight:600}
 .brand b{font-family:var(--f-display);font-size:1.25rem;font-weight:800;font-stretch:85%}
@@ -229,11 +221,8 @@ body.mac .k-mac,body.win .k-win{display:inline}
 input.search{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:var(--r);padding:8px 12px;font:inherit;width:100%;max-width:360px}
 </style>
 
-</head>
-<body>
 <div class="shell">
   <aside class="side">
-    <a class="back" id="back-link" href="../" hidden>&larr; All projects</a>
     <a class="brand" href="#home"><span class="brand-cell">B203</span><b>203B Prep</b></a>
     <nav class="nav" aria-label="Modules">
       <a href="#home"><span class="col">A</span>Start here<span class="pct"></span></a>
@@ -714,7 +703,7 @@ FROM sales GROUP BY region, product;</pre>
 </div>
 
 <script>
-const XLSX_FILES = {};
+const XLSX_FILES = /*XLSX_DATA*/;
 </script>
 <script>
 (function(){
@@ -1611,8 +1600,6 @@ if(inClaude){
   (async () => { try{ dl = await window.claude.use("downloads"); }catch(e){ dl = null; }
     if(!dl) $("#dl-status").textContent = "Downloads aren't available in this view.";
   })();
-} else {
-  const back = $("#back-link"); if(back) back.hidden = false;
 }
 
 /* ================= GLOSSARY ================= */
@@ -1688,6 +1675,3 @@ const st = document.createElement("style"); st.textContent = "body.mac td.k-mac,
 renderIS(); renderBS(); initSort(); renderDrop(); renderRC(); renderABC(); renderRef(); runLab(); renderGloss(); renderProgress(); route();
 })();
 </script>
-
-</body>
-</html>
